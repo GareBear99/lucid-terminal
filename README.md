@@ -39,9 +39,17 @@ Lucid Terminal, LuciferAI built in. A local-first terminal with its own anchored
 
 ## Screenshots
 
-### Terminal with History
-![Lucid Terminal](docs/images/lucid-terminal-main.jpg)
-*Terminal with History panel, DEFCON 3, FixNet status line, blood drop in the prompt bar, Sentinel face button. Full window, no cursor.*
+### Terminal + AI Chat
+![Lucid Terminal terminal and AI Chat](docs/images/lucid-terminal-ai-chat.jpg)
+*Terminal and AI Chat together, full window: a real conversation beside the shell at DEFCON 3, chat on its own surface. No cursor.*
+
+### Settings
+![Lucid Terminal Settings](docs/images/lucid-terminal-settings.jpg)
+*Settings full window: Appearance themes and every settings section. Real panel, no cursor.*
+
+### Synth
+![Lucid Terminal synth mounted](docs/images/lucid-terminal-synth.jpg)
+*Synth full window with Lucifer the Sentinel mounted: Proto-Synth shell, wireframe globe, Neural Synth mounted in the glowing eye. Not a musical synthesizer, and no AI chat on the synth. No cursor.*
 
 ### Profiles
 ![Lucid Terminal profiles](docs/images/lucid-terminal-profiles.jpg)

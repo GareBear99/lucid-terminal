@@ -1,349 +1,85 @@
-# 🔥 Lucid Terminal - Agentic Development Environment
+# Lucid Terminal
 
-> **AI-Native Terminal • Offline-First • LuciferAI Built-In • Enterprise-Grade • Privacy-First**
+**Website:** https://garebear99.github.io/lucid-terminal/ · **Download:** [Lucid Terminal v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0) · **Sponsor:** https://github.com/sponsors/GareBear99
+
+Lucid Terminal, LuciferAI built in. A local-first terminal with its own anchored surfaces — Synth, AI Chat, and LuciferAI — a plain terminal when LuciferAI is off, and opt-in add-ons that are never preinstalled.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
 [![Electron](https://img.shields.io/badge/Electron-Latest-purple)](https://www.electronjs.org/)
-[![Open Source](https://img.shields.io/badge/Open%20Source-❤️-green.svg)]()
-[![Node.js](https://img.shields.io/badge/Node.js-16+-brightgreen)](https://nodejs.org/)
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/rustyspoon)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/rustyspoon)
-[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/GareBear99)
+## Screenshots
 
-**Lucid Terminal** is a modern, AI-native terminal application built from the ground up with intelligence at its core. Unlike traditional terminals with AI bolted on, Lucid integrates **[LuciferAI](https://github.com/GareBear99/LuciferAI_Local)** as its native execution engine, bringing professional-grade AI assistance directly into your development workflow.
+### Terminal
+![Lucid Terminal](docs/images/lucid-terminal-main.jpg)
+*Terminal with History, DEFCON 3, FixNet status line, blood drop in the prompt bar, and the Sentinel face button. Current development build, November 2026.*
 
-### What Makes Lucid Different?
+### Profiles
+![Lucid Terminal profiles](docs/images/lucid-terminal-profiles.jpg)
+*Profile picker: Default first, created profiles, and Guest Access.*
 
-**Not a Fork, Not a Wrapper** - Lucid Terminal is original TypeScript/Electron architecture that implements LuciferAI's proven offline-first principles as a native plugin system. While inspired by modern terminal UX patterns, every line is purpose-built for AI integration.
+## Status: release vs. current development
 
-**LuciferAI as the Default Engine** - LuciferAI isn't an add-on; it's the core execution layer. The terminal is designed around its 5-tier model system, FixNet consensus engine, and quality grading algorithms. Think of Lucid as the professional GUI frontend to LuciferAI's powerful backend.
+- **Released:** [v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0), 2026-11-09 — macOS (Intel and Apple Silicon), Linux AppImage, and Linux .deb downloads.
+- **Current development (`master`):** 63 commits past the v1.1.0 tag, 561 files changed, about 123,655 insertions. Source and Electron files grew from 260 at the tag to 468 on `master`. This work is not in a packaged release yet; `package.json` still reads 1.1.0.
+- **Sentinel:** dormant. It stays dormant until it is deliberately woken; nothing in the release or on `master` claims otherwise.
 
-**Enterprise-Grade Architecture** - Built with TypeScript, Electron, and React for production reliability. DARPA-level documentation, security-first design, and comprehensive testing make this ready for serious development work.
+### Landed on `master` since v1.1.0
 
-*"Professional AI Development, Zero Compromise."*
+- Split panes with stable pane homes, split/unsplit, equalize, detach/resnap, and tab/split sweeps.
+- Editor depth: Monaco inline completions, tree-sitter structure, TypeScript language server contract, command palette, fuzzy finder, git gutter and git panel, find-and-replace, checkpoints with Keep/Reject, workspace persistence.
+- Agent surfaces: driving-agent picker, agent loop with file index, verify loop with edit contract, pattern completions learned from the user's own code, Copilot client and picker.
+- FixNet: Pages publish channel, pull-only sync, verified SP grant, genesis root, live-measured offline status instead of a fixed percentage.
+- Session persistence, local index, GPU terminal, command palette, crash capture with a Crash log tab, renderer-crash guards.
+- Profiles and security: per-profile command history and SP buckets, guest session-only history, logout rules, Security tab, Authenticator label sync, Stripe connect in Settings > Security.
+- Updates: Settings > Updates tab, startup alert, per-profile do-not-show-again.
+- SPSC tick stream with counts by construction and per-producer refusal visibility; Memory tab in Settings.
+- NCO toolbar section and NCO view.
+- Web search for the driving intelligence through the browser tab; right-click Paste panel; main window opens on the primary display.
 
----
+## The anchored surfaces
 
-## 📸 Screenshots
+In order: **Synth > AI Chat > LuciferAI**. Persona, MCP, gh-ai, and Android are opt-in add-ons, none preinstalled.
 
-### Main Interface
-![Lucid Terminal UI](docs/images/lucid-terminal-ui.jpg)
-*Lucid Terminal with offline FixNet status, dual terminal tabs, and integrated file explorer*
+### Synth
 
-### Command Reference
-![Command Reference](docs/images/command-reference.jpg)
-*Complete command reference with 45+ commands across 12 categories*
+The synth is not a musical synthesizer. It is the Proto-Synth Grid Engine shell — Iteration 10 matrix synth v67, a wireframe globe with an eye at its centre, blueprint-gated and empty in `WAIT_BLUEPRINT` until a blueprint mounts. The Iteration 11 Neural Synth sits mounted in the eye — planner, critic, repair, memory, routes, receipts, archive, runtime — as the embodiment mount for LuciferAI and the Sentinel. A vessel, not an instrument.
 
----
+### AI Chat
 
-## ✨ Key Features
+AI Chat is its own surface, separate from the terminal. It has nothing to do with terminal execution; mundane asks cost 0 SP.
 
-### 🎯 LuciferAI Plugin Integration
-- **Offline FixNet**: Most fixes work without LLM using local templates — the offline success rate is measured live from real lookups (see `fixnet stats`), not a fixed percentage
-- **11-Grade Quality System**: A+ to F- fix quality grading with intelligent filtering
-- **5-Tier Model System**: Tier 0 (nano) to Tier 4 (expert) automatic routing
-- **FixNet Integration**: Encrypted, collaborative fix dictionary
-- **Step-by-Step Execution**: Visual progress for script creation and testing
+### LuciferAI
 
-### 🚀 Warp AI-Style Experience
-- **Segmented Display**: File references with exact line numbers `✓ /path/to/file.ts (123-456)`
-- **5-Phase Workflow**: Parse → Route → Execute → Validate → Complete
-- **Real-Time Progress**: Loading indicators and status updates `⏳ Warping...`
-- **Tier 2+ Thinking**: Shows model reasoning for complex requests
+LuciferAI is built in, driven by LLMBuilder, which works without a mount. Two mounts exist: the brain GGUF sidecar, and the synth embodiment above.
 
-### 🧠 Intelligent Model Management
-- **Auto-Tier Selection**: Starts with highest available tier, falls back gracefully
-- **40+ Model Library**: TinyLlama to Llama 3.1 405B across 5 tiers
-- **Bypass Routing**: Tier 4→3→2→1→0 for quality, then shell fallback
-- **Validation System**: Syntax checking, execution testing, auto-fix retry
+### Blood drop
 
----
+The blood drop is a silencer, not an off switch. Silenced means greyed, visible, and clickable while the runtime and ticks keep running. It disappears only when LuciferAI is turned off in Settings — then Lucid is a plain terminal with zero residue. The bubbles are the blood drop: one toggle, never two.
 
-## 🚀 Quick Start - How to Run Lucid Terminal
+### DEFCON 3
 
-### **Installation**
+DEFCON 3 always, until the revamp just before the Creator Build. Non-devmode matches a clean terminal layout; devmode opens the multitask zone with the terminal above and LuciferAI below. The main screen is splashscreen misty black.
+
+## Install and run
+
+Download the packaged build from the [v1.1.0 release](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0), or run current development from source:
 
 ```bash
-# Clone the repository
 git clone https://github.com/GareBear99/lucid-terminal.git
 cd lucid-terminal
-
-# Install dependencies
 npm install
-
-# Start development
 npm run dev
-
-# Build production (macOS)
-npm run build
 ```
 
-### **First Launch**
+Build a production package with the platform scripts in `package.json` (for example `npm run build` on macOS). The live branch is `master`.
 
-On first launch, Lucid Terminal will:
-- ✅ **Auto-detect** installed Ollama models
-- ✅ **Configure** LuciferAI plugin with highest available tier
-- ✅ **Initialize** FixNet dictionary for offline fixes
-- ✅ **Start instantly** on subsequent launches (< 1 sec)
+## Documentation
 
-### **Usage Examples**
+- Website: https://garebear99.github.io/lucid-terminal/
+- Command reference: [docs/COMMANDS.md](docs/COMMANDS.md)
+- Releases: https://github.com/GareBear99/lucid-terminal/releases
 
-```bash
-# Start Lucid Terminal (after build)
-open "dist/mac/Lucid Terminal.app"
+## License
 
-# Or use development mode
-npm run dev
-
-# Now try these commands in the terminal:
-> help                                    # Show all 45+ commands
-> /llm list                               # See available models  
-> make me a script that tells me my gps   # Create scripts with AI
-> /fix broken_script.py                   # Auto-fix with quality grading
-> what is TypeScript                      # Ask questions
-> /models                                 # Manage AI models
-> /fixnet sync                            # Sync community fixes
-```
-
-### **System Requirements**
-
-| Component | Requirement |
-|-----------|-------------|
-| **OS** | macOS 10.14+, Windows 10+, Linux |
-| **Node.js** | 16.0+ |
-| **RAM** | 8GB minimum, 16GB+ recommended |
-| **Disk** | 5GB for app, 50GB+ for all AI models |
-| **Internet** | Optional (only for model downloads) |
-
-### **What You Get Out of the Box**
-
-✅ **5-Tier Model System** - TinyLlama to Llama 3.1 405B automatic routing  
-✅ **Warp AI-Style UX** - Segmented display with exact file references  
-✅ **Script Generation** - Natural language → Python/Bash/TypeScript scripts  
-✅ **Quality Grading** - 11-grade system (A+ to F-) for fixes  
-✅ **Step-by-Step Execution** - Visual progress with validation phases  
-✅ **FixNet Integration** - offline success rate measured live from real lookups, with community fixes  
-✅ **Command Registry** - 45+ commands across 12 categories  
-✅ **Tier 2+ Thinking** - Shows model reasoning for transparency
-
----
-
-## 🎯 Zero-LLM Operation
-
-**CRITICAL DIFFERENTIATOR:** Lucid Terminal runs deterministic commands and cached fixes WITHOUT any LLM
-
-**Why This Matters:**
-
-- ✅ **45+ commands work offline** - No cloud/API required
-- ✅ **Air-gapped capable** - Secure environments (military, research)
-- ✅ **FixNet consensus system** - Community-validated fixes
-- ✅ **5-tier fallback** - High auto-recovery success rate
-- ✅ **Emergency mode** - Works even when everything fails
-
-**Commands That Work WITHOUT LLM:**
-
-```bash
-# File operations (100% available)
-> /ls ~/Documents      # Native OS operations
-> /cat file.txt        # Read files
-> /grep pattern        # Search content
-
-# Script execution with FixNet (offline success measured live)
-> /run script.py       # Detects errors automatically
-> /fix broken.py       # Applies consensus fixes
-
-# System management (100% available)  
-> /llm list            # Manage models without LLM
-> /models              # View model status
-> /fixnet sync         # Community fixes
-> /help                # Complete command reference
-```
-
-**vs Competitors:**
-
-- GitHub Copilot: 0% without cloud ❌
-- Cursor: 0% without API ❌
-- Codeium: 0% offline ❌
-- **Lucid Terminal: works without LLM** ✅
-
----
-
-## 📊 Feature Parity with LuciferAI_Local
-
-| Feature | LuciferAI_Local | Lucid Terminal | Status |
-|---------|----------------|----------------|--------|
-| **Offline Success Rate** | Unmeasured | Unmeasured — computed live from real FixNet lookups | ✅ |
-| **Quality Grading System** | 11 grades (A+ to F-) | 11 grades (A+ to F-) | ✅ |
-| **Relevance Formula** | `similarity*0.40 + successRate*0.30 + recency*0.20 + usage*0.10` | Exact match | ✅ |
-| **Tier System** | 5 tiers (0-4) | 5 tiers (0-4) | ✅ |
-| **Bypass Routing** | Highest tier first | Tier 4→3→2→1→0 | ✅ |
-| **Step-by-Step Execution** | `print_step()` format | Matching format | ✅ |
-| **Warp AI Display** | N/A | Segmented display with file refs | ✅+ |
-| **Command Registry** | 45+ commands | 45+ commands | ✅ |
-| **Thinking Display** | Tier 2+ | Tier 2+ | ✅ |
-| **Fix Dictionary** | FixNet encrypted | FixNet encrypted | ✅ |
-| **Validation Phases** | Multi-phase | 5-phase workflow | ✅ |
-
----
-
-## 🏗️ Architecture
-
-### **Core Systems**
-
-```
-┌─────────────────────────────────────────────────────┐
-│                  User Input                         │
-└────────────────┬────────────────────────────────────┘
-                 │
-                 ▼
-┌─────────────────────────────────────────────────────┐
-│             IntentParser                            │
-│  Analyzes intent, extracts parameters              │
-└────────────────┬────────────────────────────────────┘
-                 │
-                 ▼
-┌─────────────────────────────────────────────────────┐
-│          WorkflowOrchestrator                       │
-│  5-Phase: Parse → Route → Execute → Validate       │
-│  → Complete (with SegmentedDisplay)                 │
-└────────────────┬────────────────────────────────────┘
-                 │
-         ┌───────┴────────┐
-         ▼                ▼
-┌─────────────────┐  ┌─────────────────┐
-│  BypassRouter   │  │  FixNetRouter   │
-│  Tier 4→3→2→1→0 │  │  Quality Grading│
-└────────┬────────┘  └────────┬────────┘
-         │                    │
-         ▼                    ▼
-┌─────────────────┐  ┌─────────────────┐
-│ ScriptExecutor  │  │  FixDictionary  │
-│ Step-by-step    │  │  A+ to F- fixes │
-└─────────────────┘  └─────────────────┘
-```
-
-### **Key Components**
-
-- **`workflowOrchestrator.ts`** (623 lines) - 5-phase workflow coordination
-- **`bypassRouter.ts`** (312 lines) - Tier 4→0 intelligent routing
-- **`fixnetRouter.ts`** (445 lines) - Quality grading integration
-- **`fixQualityGrader.ts`** (305 lines) - 11-grade quality system
-- **`segmentedDisplay.ts`** (281 lines) - Warp AI-style display
-- **`scriptExecutor.ts`** (385 lines) - Step-based execution
-- **`commandRegistry.ts`** (748 lines) - 45+ command library
-
----
-
-## 📚 Command Reference
-
-### **Direct Commands** (7 commands)
-⚡ `/help`, `/fix <file>`, `/models`, `/llm list`, `/chat`, `/exec <cmd>`, `/pwd`
-
-### **FixNet Commands** (3 commands)
-🔧 `/fixnet search`, `/fixnet sync`, `/fixnet status`
-
-### **Model Management** (4 commands)
-🧠 `/model list`, `/model switch`, `/model install`, `/model info`
-
-### **AI Code Generation** (2 commands)
-✨ `/generate`, `/build`
-
-### **Workflow & System** (4 commands)
-⚙️ `/workflow status`, `/validate`, `/history`, `/settings`
-
-### **Natural Language** (2 commands)
-💬 Any question or request without `/` prefix routes to LLM
-
-**View complete reference**: Type `/help` in terminal or see [COMMANDS.md](docs/COMMANDS.md)
-
----
-
-## 🛠️ Development
-
-### **Tech Stack**
-
-- **Frontend**: React 18 + TypeScript
-- **Backend**: Electron + Node.js
-- **UI Framework**: Custom terminal components
-- **AI Integration**: Ollama API
-- **Styling**: CSS Modules
-
-### **Project Structure**
-
-```
-lucid-terminal/
-├── electron/
-│   ├── core/
-│   │   ├── workflow/        # 5-phase orchestration
-│   │   ├── routing/         # Tier-based routing
-│   │   ├── fixnet/          # Quality grading & dictionary
-│   │   ├── executor/        # Script execution
-│   │   ├── display/         # Segmented display
-│   │   └── commands/        # Command registry
-│   ├── plugins/
-│   │   └── luciferAI/       # LuciferAI plugin
-│   └── main.ts              # Electron main process
-├── src/
-│   ├── components/          # React components
-│   ├── hooks/               # Custom hooks
-│   └── types/               # TypeScript types
-└── tests/                   # Test suites
-```
-
-### **Building from Source**
-
-```bash
-# Development mode with hot reload
-npm run dev
-
-# Type checking
-npm run typecheck
-
-# Build for production (macOS)
-npm run build
-
-# Build for Windows
-npm run build:win
-
-# Build for Linux
-npm run build:linux
-```
-
-### **Contributing**
-
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
----
-
-## 📄 License
-
-MIT License - see [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-**Built on LuciferAI's Foundation**:
-
-Lucid Terminal implements the core AI principles and algorithms from **[LuciferAI_Local](https://github.com/GareBear99/LuciferAI_Local)**, including:
-- FixNet consensus system and quality grading
-- 5-tier model routing with intelligent fallback
-- Offline-first architecture (success measured from real lookups, not a fixed percentage)
-- Step-by-step validation and auto-fix patterns
-- Relevance scoring formula: `similarity*0.40 + successRate*0.30 + recency*0.20 + usage*0.10`
-
-Lucid Terminal brings these proven algorithms into a modern Electron-based GUI with professional TypeScript architecture, file explorer integration, and real-time visual feedback. While LuciferAI_Local excels as a CLI tool, Lucid targets developers who want the same intelligence in a full-featured terminal application.
-
----
-
-## 📞 Support
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/GareBear99/lucid-terminal/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/GareBear99/lucid-terminal/discussions)
-- 📧 **Email**: Contact via GitHub profile
-
----
-
-**Built with ❤️ by developers, for developers.**
+MIT. See [LICENSE](LICENSE).

@@ -10,7 +10,7 @@
 
 # Lucid Terminal
 
-**LuciferAI built in.**
+**LLMBuilder is the driving intelligence. LuciferAI is a toggleable overlay.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
@@ -23,13 +23,13 @@
 
 </div>
 
-Lucid Terminal, LuciferAI built in. A local-first terminal with its own anchored surfaces — Synth, AI Chat, and LuciferAI — a plain terminal when LuciferAI is off, and opt-in add-ons that are never preinstalled.
+Lucid Terminal is a local-first terminal. **LLMBuilder is the driving intelligence** and runs in the **terminal Agent mode windows**, one and the same with the terminal — it is not the synth. **LuciferAI is a separate toggleable intelligence overlay** that gets **its own synth later** and has **nothing to do with the terminal or LLMBuilder**: turn it off and Lucid is a plain terminal with zero residue, Agent mode unaffected. Anchored surfaces are Synth, AI Chat, and LuciferAI; opt-in add-ons are never preinstalled.
 
 ## Current status
 
 | | |
 |---|---|
-| **Product** | Lucid Terminal — local-first terminal, LuciferAI built in |
+| **Product** | Lucid Terminal — local-first terminal; LLMBuilder driving intelligence in Agent mode; LuciferAI toggleable overlay |
 | **Released** | [v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0), 2026-11-09 — macOS (Intel and Apple Silicon), Linux AppImage, Linux .deb |
 | **Development** | `master`, 63 commits past v1.1.0, not yet packaged; `package.json` still reads 1.1.0 |
 | **License** | MIT |
@@ -70,19 +70,23 @@ Lucid Terminal, LuciferAI built in. A local-first terminal with its own anchored
 
 ## The anchored surfaces
 
-In order: **Synth > AI Chat > LuciferAI**. Persona, MCP, gh-ai, and Android are opt-in add-ons, none preinstalled.
+In order: **Synth > AI Chat > LuciferAI**. Persona, MCP, gh-ai, and Android are opt-in add-ons, none preinstalled. These surfaces are separate from the driving intelligence: **LLMBuilder runs in the terminal Agent mode windows**, and LuciferAI is a toggleable overlay with nothing to do with the terminal or LLMBuilder.
 
 ### Synth
 
-The synth is not a musical synthesizer. It is the Proto-Synth Grid Engine shell — Iteration 10 matrix synth v67, a wireframe globe with an eye at its centre, blueprint-gated and empty in `WAIT_BLUEPRINT` until a blueprint mounts. The Iteration 11 Neural Synth sits mounted in the eye — planner, critic, repair, memory, routes, receipts, archive, runtime — as the embodiment mount for LuciferAI and the Sentinel. A vessel, not an instrument. AI Chat is its own separate surface.
+The synth is not a musical synthesizer. It is the Proto-Synth Grid Engine shell — Iteration 10 matrix synth v67, a wireframe globe with an eye at its centre, blueprint-gated and empty in `WAIT_BLUEPRINT` until a blueprint mounts. The Iteration 11 Neural Synth sits mounted in the eye. The synth is on the LuciferAI overlay side: **LuciferAI gets its own synth later**, separate from the terminal. It is **not LLMBuilder** — the driving intelligence runs in terminal Agent mode, never in the synth. A vessel, not an instrument. AI Chat is its own separate surface.
 
 ### AI Chat
 
 AI Chat is its own surface, separate from the terminal. It has nothing to do with terminal execution; mundane asks cost 0 SP.
 
+### LLMBuilder — the driving intelligence
+
+LLMBuilder is the driving intelligence. It runs in the terminal Agent mode windows, one and the same with the terminal: the agent requests a tool and the driving intelligence allows that pass. It is not the synth, and it is not LuciferAI. Turning LuciferAI off does not touch Agent mode.
+
 ### LuciferAI
 
-LuciferAI is built in, driven by LLMBuilder, which works without a mount. Two mounts exist: the brain GGUF sidecar, and the synth embodiment above.
+LuciferAI is a toggleable intelligence overlay. It does not drive the terminal, it is not driven by LLMBuilder, and it has nothing to do with the terminal or LLMBuilder. It gets its own synth later — which is why the synth belongs to the overlay side, not to the terminal and not to the driving intelligence.
 
 ### Blood drop
 
@@ -94,6 +98,7 @@ DEFCON 3 always, until the revamp just before the Creator Build. Non-devmode mat
 
 ## Later
 
+- LuciferAI's own synth, as the overlay's separate embodiment, later.
 - Premium accounts: blood grid theme, living golems, marker collectibles tab unlocked in summons (first markers replace homunculi briefly or permanently, mouse-facing toggle like homunculi eyes).
 - User-to-user widget marketplace, Discord-like, inside Lucid.
 

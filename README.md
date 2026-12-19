@@ -1,36 +1,59 @@
+> Part of the [TizWildin Entertainment HUB](https://garebear99.github.io/TizWildinEntertainmentHUB/) ecosystem.
+>
+> [Lucid Terminal](https://garebear99.github.io/lucid-terminal/) · [Gatorrent](https://garebear99.github.io/Gatorrent/) · [FreeEQ8](https://github.com/GareBear99/FreeEQ8) · [ADMENSION](https://garebear99.github.io/ADMENSION/) · [VALLIS](https://garebear99.github.io/VALLIS/)
+>
+> **SoundCloud:** [TizWildin on SoundCloud](https://soundcloud.com/tizwildin)
+> **Awesome Audio:** [awesome-audio-plugins-dev](https://github.com/GareBear99/awesome-audio-plugins-dev)
+> **Voxel Audio:** [Voxel_Audio](https://github.com/GareBear99/Voxel_Audio)
+
+<div align="center">
+
 # Lucid Terminal
 
-**Website:** https://garebear99.github.io/lucid-terminal/ · **Download:** [Lucid Terminal v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0) · **Sponsor:** https://github.com/sponsors/GareBear99
-
-Lucid Terminal, LuciferAI built in. A local-first terminal with its own anchored surfaces — Synth, AI Chat, and LuciferAI — a plain terminal when LuciferAI is off, and opt-in add-ons that are never preinstalled.
+**LuciferAI built in.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
 [![Electron](https://img.shields.io/badge/Electron-Latest-purple)](https://www.electronjs.org/)
+[![Stars](https://img.shields.io/github/stars/GareBear99/lucid-terminal?style=flat&label=Stars&color=eab308)](https://github.com/GareBear99/lucid-terminal)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GareBear99)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-ff5e5b?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/luciferai)
+
+**Website:** https://garebear99.github.io/lucid-terminal/ · **Download:** [Lucid Terminal v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0) · **All releases:** https://github.com/GareBear99/lucid-terminal/releases
+
+</div>
+
+Lucid Terminal, LuciferAI built in. A local-first terminal with its own anchored surfaces — Synth, AI Chat, and LuciferAI — a plain terminal when LuciferAI is off, and opt-in add-ons that are never preinstalled.
+
+## Current status
+
+| | |
+|---|---|
+| **Product** | Lucid Terminal — local-first terminal, LuciferAI built in |
+| **Released** | [v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0), 2026-11-09 — macOS (Intel and Apple Silicon), Linux AppImage, Linux .deb |
+| **Development** | `master`, 63 commits past v1.1.0, not yet packaged; `package.json` still reads 1.1.0 |
+| **License** | MIT |
+| **Sentinel** | Dormant, until deliberately woken |
+| **CI** | Tests workflow currently failing on `master` (same failure since November) — stated honestly, fix in progress |
+| **Next release gate** | No new release packaged until all features are in and tested and the temp verification flow is heavily checked |
 
 ## Screenshots
 
-### Terminal
+### Terminal with History
 ![Lucid Terminal](docs/images/lucid-terminal-main.jpg)
-*Terminal with History, DEFCON 3, FixNet status line, blood drop in the prompt bar, and the Sentinel face button. Current development build, November 2026.*
+*Terminal with History panel, DEFCON 3, FixNet status line, blood drop in the prompt bar, Sentinel face button. Full window, no cursor.*
 
 ### Profiles
 ![Lucid Terminal profiles](docs/images/lucid-terminal-profiles.jpg)
 *Profile picker: Default first, created profiles, and Guest Access.*
 
-## Status: release vs. current development
+## Landed on master since v1.1.0
 
-- **Released:** [v1.1.0](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0), 2026-11-09 — macOS (Intel and Apple Silicon), Linux AppImage, and Linux .deb downloads.
-- **Current development (`master`):** 63 commits past the v1.1.0 tag, 561 files changed, about 123,655 insertions. Source and Electron files grew from 260 at the tag to 468 on `master`. This work is not in a packaged release yet; `package.json` still reads 1.1.0.
-- **Sentinel:** dormant. It stays dormant until it is deliberately woken; nothing in the release or on `master` claims otherwise.
-
-### Landed on `master` since v1.1.0
-
-- Split panes with stable pane homes, split/unsplit, equalize, detach/resnap, and tab/split sweeps.
+- Split panes with stable pane homes, split/unsplit, equalize, detach/resnap, tab/split sweeps.
 - Editor depth: Monaco inline completions, tree-sitter structure, TypeScript language server contract, command palette, fuzzy finder, git gutter and git panel, find-and-replace, checkpoints with Keep/Reject, workspace persistence.
 - Agent surfaces: driving-agent picker, agent loop with file index, verify loop with edit contract, pattern completions learned from the user's own code, Copilot client and picker.
 - FixNet: Pages publish channel, pull-only sync, verified SP grant, genesis root, live-measured offline status instead of a fixed percentage.
-- Session persistence, local index, GPU terminal, command palette, crash capture with a Crash log tab, renderer-crash guards.
+- Session persistence, local index, GPU terminal, crash capture with Crash log tab, renderer-crash guards.
 - Profiles and security: per-profile command history and SP buckets, guest session-only history, logout rules, Security tab, Authenticator label sync, Stripe connect in Settings > Security.
 - Updates: Settings > Updates tab, startup alert, per-profile do-not-show-again.
 - SPSC tick stream with counts by construction and per-producer refusal visibility; Memory tab in Settings.
@@ -43,7 +66,7 @@ In order: **Synth > AI Chat > LuciferAI**. Persona, MCP, gh-ai, and Android are 
 
 ### Synth
 
-The synth is not a musical synthesizer. It is the Proto-Synth Grid Engine shell — Iteration 10 matrix synth v67, a wireframe globe with an eye at its centre, blueprint-gated and empty in `WAIT_BLUEPRINT` until a blueprint mounts. The Iteration 11 Neural Synth sits mounted in the eye — planner, critic, repair, memory, routes, receipts, archive, runtime — as the embodiment mount for LuciferAI and the Sentinel. A vessel, not an instrument.
+The synth is not a musical synthesizer. It is the Proto-Synth Grid Engine shell — Iteration 10 matrix synth v67, a wireframe globe with an eye at its centre, blueprint-gated and empty in `WAIT_BLUEPRINT` until a blueprint mounts. The Iteration 11 Neural Synth sits mounted in the eye — planner, critic, repair, memory, routes, receipts, archive, runtime — as the embodiment mount for LuciferAI and the Sentinel. A vessel, not an instrument. AI Chat is its own separate surface.
 
 ### AI Chat
 
@@ -61,6 +84,11 @@ The blood drop is a silencer, not an off switch. Silenced means greyed, visible,
 
 DEFCON 3 always, until the revamp just before the Creator Build. Non-devmode matches a clean terminal layout; devmode opens the multitask zone with the terminal above and LuciferAI below. The main screen is splashscreen misty black.
 
+## Later
+
+- Premium accounts: blood grid theme, living golems, marker collectibles tab unlocked in summons (first markers replace homunculi briefly or permanently, mouse-facing toggle like homunculi eyes).
+- User-to-user widget marketplace, Discord-like, inside Lucid.
+
 ## Install and run
 
 Download the packaged build from the [v1.1.0 release](https://github.com/GareBear99/lucid-terminal/releases/tag/v1.1.0), or run current development from source:
@@ -72,13 +100,26 @@ npm install
 npm run dev
 ```
 
-Build a production package with the platform scripts in `package.json` (for example `npm run build` on macOS). The live branch is `master`.
+Build a production package with the platform scripts in `package.json` (for example `npm run build` on macOS). The live branch is `master`, not `main`.
 
 ## Documentation
 
 - Website: https://garebear99.github.io/lucid-terminal/
+- Docs index: [docs/README.md](docs/README.md)
 - Command reference: [docs/COMMANDS.md](docs/COMMANDS.md)
+- Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
+- Known issues: [KNOWN_ISSUES.md](KNOWN_ISSUES.md)
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
 - Releases: https://github.com/GareBear99/lucid-terminal/releases
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Security reports: [SECURITY.md](SECURITY.md).
+
+## Support
+
+- GitHub Sponsors: https://github.com/sponsors/GareBear99
+- Ko-fi: https://ko-fi.com/luciferai
 
 ## License
 
